@@ -1,185 +1,268 @@
+/*
+  Forest colors: deep green with gold highlights. They match the
+  joshestus.tech homepage (repo joshestus-hub, site/styles.css).
+  The light and dark looks follow the visitor's device setting.
+  All text colors meet WCAG AA (4.5:1) on their backgrounds.
+*/
+:root {
+  --bg: #f6f4ea;
+  --surface: #fffdf6;
+  --text: #1a2b21;
+  --muted: #4d5c52;
+  --heading: #1f4d33;
+  --accent: #2d6a45;
+  --accent-hover: #8a6410;
+  --gold: #a67c00;
+  --border: #ddd8c4;
+  --code-bg: #ebe7d6;
+  --code-text: #5a4a0c;
+  --quote-bg: #eef2e6;
+  --quote-text: #1a2b21;
+  --band: #dde8d6;
+  --band-text: #1a2b21;
+  --band-muted: #3d5446;
+  --shadow: rgba(26, 43, 33, 0.18);
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f1712;
+    --surface: #17231b;
+    --text: #e8ecdf;
+    --muted: #a9b8aa;
+    --heading: #e3c065;
+    --accent: #e3c065;
+    --accent-hover: #f0d488;
+    --gold: #d4af37;
+    --border: #2a3a2f;
+    --code-bg: #1f2e24;
+    --code-text: #e9c46a;
+    --quote-bg: #17231b;
+    --quote-text: #c9d3c4;
+    --band: #1a3224;
+    --band-text: #f3efe0;
+    --band-muted: #b9c9b9;
+    --shadow: rgba(0, 0, 0, 0.6);
+  }
+}
+
 body {
-    background-color: #1f1c25;
-    color: #f0e6d1;
-    font-family: "Luminari", "Georgia", serif;
-    line-height: 1.7;
-    margin: 0;
-    padding: 20px;
-    max-width: 800px;
-    margin-left: auto;
-    margin-right: auto;
-  }
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: "Luminari", "Georgia", serif;
+  line-height: 1.7;
+  margin: 0 auto;
+  padding: 0 20px 40px;
+  max-width: 800px;
+}
 
-  b {
-    font-weight: 900;
-  }
+b {
+  font-weight: 900;
+}
 
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--heading);
+  margin-top: 24px;
+  margin-bottom: 16px;
+}
+
+@media (prefers-color-scheme: dark) {
   h1,
   h2,
   h3,
   h4,
   h5,
   h6 {
-    color: #dda15e;
-    margin-top: 24px;
-    margin-bottom: 16px;
     text-shadow: 2px 2px 4px #000;
   }
+}
 
-  h1 {
-    font-size: 2.5em;
-  }
+h1 {
+  font-size: 2.5em;
+}
 
-  h2 {
-    font-size: 2em;
-  }
+h2 {
+  font-size: 2em;
+}
 
-  h3 {
-    font-size: 1.5em;
-  }
+h3 {
+  font-size: 1.5em;
+}
 
-  h4,
-  h5,
-  h6 {
-    font-size: 1.2em;
-  }
+h4,
+h5,
+h6 {
+  font-size: 1.2em;
+}
 
-  a {
-    color: #e0a96d;
-    text-decoration: none;
-    border-bottom: 2px solid #e0a96d;
-  }
+a {
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 2px solid var(--gold);
+}
 
-  a:hover {
-    color: #f4a261;
-    border-color: #f4a261;
-  }
+a:hover {
+  color: var(--accent-hover);
+  border-color: var(--accent-hover);
+}
 
-  ul,
-  ol {
-    padding-left: 30px;
-  }
+a:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
 
-  code {
-    background-color: #3c3c42;
-    border-radius: 6px;
-    color: #e9c46a;
-    padding: 0.4em 0.6em;
-    font-family: "Courier New", monospace;
-  }
+ul,
+ol {
+  padding-left: 30px;
+}
 
-  pre code {
-    padding: 0;
-  }
+code {
+  background-color: var(--code-bg);
+  border-radius: 6px;
+  color: var(--code-text);
+  padding: 0.4em 0.6em;
+  font-family: "Courier New", monospace;
+}
 
-  pre {
-    background-color: #3c3c42;
-    border-radius: 6px;
-    padding: 1em;
-    overflow: auto;
-    box-shadow: 2px 2px 6px #000;
-  }
+pre code {
+  padding: 0;
+}
 
-  blockquote {
-    background-color: #2e2c35;
-    border-left: 4px solid #8d99ae;
-    padding-left: 2em;
-    margin-left: 0;
-    padding-top: 0.5em;
-    padding-bottom: 0.5em;
-    padding-right: 0.5em;
-    color: #ddd;
-    font-style: italic;
-  }
+pre {
+  background-color: var(--code-bg);
+  border-radius: 6px;
+  padding: 1em;
+  overflow: auto;
+  box-shadow: 2px 2px 6px var(--shadow);
+}
 
-  img {
-    max-width: 100%;
-    height: auto;
-    border-radius: 6px;
-    border: 3px solid #3c3c42;
-    box-shadow: 3px 3px 6px #000;
-  }
+blockquote {
+  background-color: var(--quote-bg);
+  border-left: 4px solid var(--gold);
+  padding-left: 2em;
+  margin-left: 0;
+  padding-top: 0.5em;
+  padding-bottom: 0.5em;
+  padding-right: 0.5em;
+  color: var(--quote-text);
+  font-style: italic;
+}
 
-  ::-webkit-scrollbar {
-    width: 12px;
-    height: 12px;
-  }
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+  border: 3px solid var(--border);
+  box-shadow: 3px 3px 6px var(--shadow);
+}
 
-  ::-webkit-scrollbar-track {
-    background: #1f1c25;
-    border-radius: 6px;
-  }
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
 
-  ::-webkit-scrollbar-thumb {
-    background-color: #3c3c42;
-    border-radius: 6px;
-    border: 3px solid #1f1c25;
-  }
+::-webkit-scrollbar-track {
+  background: var(--bg);
+  border-radius: 6px;
+}
 
-  ::-webkit-scrollbar-thumb:hover {
-    background-color: #5a5466;
-  }
+::-webkit-scrollbar-thumb {
+  background-color: var(--border);
+  border-radius: 6px;
+  border: 3px solid var(--bg);
+}
 
-  * {
-    scrollbar-width: thin;
-    scrollbar-color: #3c3c42 #1f1c25;
-  }
+::-webkit-scrollbar-thumb:hover {
+  background-color: var(--muted);
+}
 
-  ::-webkit-scrollbar-corner {
-    background: #1f1c25;
-  }
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) var(--bg);
+}
 
-  /* Top bar. Same layout as the bar on the joshestus.tech homepage, in its dark colors. */
-  .topbar {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: 8px 24px;
-    padding-bottom: 12px;
-    border-bottom: 1px solid #2e3038;
-    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-    font-size: 16px;
-    line-height: 1.6;
-  }
+::-webkit-scrollbar-corner {
+  background: var(--bg);
+}
 
-  .topbar a {
-    border-bottom: 2px solid transparent;
-    text-decoration: none;
-  }
+/*
+  Top bar. Same layout and colors as the bar on the joshestus.tech homepage.
+  The box-shadow and clip-path stretch the band color to the full width of the
+  window without a wrapper element. The ::after line does the same for the gold line.
+*/
+.topbar {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 24px;
+  margin-bottom: 24px;
+  padding: 12px 0;
+  background: var(--band);
+  box-shadow: 0 0 0 100vmax var(--band);
+  clip-path: inset(0 -100vmax);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
 
-  .topbar-brand {
-    color: #ececf1;
-    font-weight: 700;
-  }
+.topbar::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 3px;
+  background: var(--gold);
+  box-shadow: 0 0 0 100vmax var(--gold);
+  clip-path: inset(0 -100vmax);
+}
 
-  .topbar-brand:hover {
-    color: #ececf1;
-    border-color: transparent;
-  }
+.topbar a {
+  border-bottom: 2px solid transparent;
+  text-decoration: none;
+}
 
-  .topbar-links {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 4px 20px;
-    margin: 0;
-    padding: 0;
-    list-style: none;
-  }
+.topbar-brand {
+  color: var(--band-text);
+  font-weight: 700;
+}
 
-  .topbar-links a {
-    display: inline-block;
-    padding: 6px 0;
-    color: #a3a3ad;
-    font-weight: 600;
-  }
+.topbar-brand:hover {
+  color: var(--band-text);
+  border-color: transparent;
+}
 
-  .topbar-links a:hover {
-    color: #ececf1;
-    border-color: transparent;
-  }
+.topbar-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
 
-  .topbar-links a[aria-current="page"] {
-    color: #ececf1;
-    border-color: #7ea2ff;
-  }
+.topbar-links a {
+  display: inline-block;
+  padding: 6px 0;
+  color: var(--band-muted);
+  font-weight: 600;
+}
+
+.topbar-links a:hover {
+  color: var(--band-text);
+  border-color: var(--band-muted);
+}
+
+.topbar-links a[aria-current="page"] {
+  color: var(--band-text);
+  border-color: var(--gold);
+}
