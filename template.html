@@ -8,6 +8,23 @@
   </head>
 
   <body>
+    <!--
+      Top bar. It matches the bar on the joshestus.tech homepage (repo
+      joshestus-hub). The links use full addresses because the build adds the
+      base path to every link that starts with "/". Projects is marked as the
+      current page, because this site is one of the projects.
+    -->
+    <header class="topbar">
+      <a class="topbar-brand" href="https://joshestus.tech/">joshestus.tech</a>
+      <nav aria-label="Main">
+        <ul class="topbar-links">
+          <li><a href="https://joshestus.tech/">Home</a></li>
+          <li><a href="https://joshestus.tech/#projects" aria-current="page">Projects</a></li>
+          <li><a href="https://joshestus.tech/about/">About</a></li>
+        </ul>
+      </nav>
+    </header>
+
     <article>{{ Content }}</article>
   </body>
 </html>
