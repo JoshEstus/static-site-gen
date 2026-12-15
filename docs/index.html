@@ -8,6 +8,23 @@
   </head>
 
   <body>
+    <!--
+      Top bar. It matches the bar on the joshestus.tech homepage (repo
+      joshestus-hub). The links use full addresses because the build adds the
+      base path to every link that starts with "/". Projects is marked as the
+      current page, because this site is one of the projects.
+    -->
+    <header class="topbar">
+      <a class="topbar-brand" href="https://joshestus.tech/">joshestus.tech</a>
+      <nav aria-label="Main">
+        <ul class="topbar-links">
+          <li><a href="https://joshestus.tech/">Home</a></li>
+          <li><a href="https://joshestus.tech/#projects" aria-current="page">Projects</a></li>
+          <li><a href="https://joshestus.tech/about/">About</a></li>
+        </ul>
+      </nav>
+    </header>
+
     <article><div><h1>Tolkien Fan Club</h1><p><img src="/static-site-gen/images/tolkien.png" alt="JRR Tolkien sitting"></img></p><p>Here's the deal, <b>I like Tolkien</b>.</p><blockquote>"I am in fact a Hobbit in all but size."  -- J.R.R. Tolkien</blockquote><h2>Blog posts</h2><ul><li><a href="/static-site-gen/blog/glorfindel">Why Glorfindel is More Impressive than Legolas</a></li><li><a href="/static-site-gen/blog/tom">Why Tom Bombadil Was a Mistake</a></li><li><a href="/static-site-gen/blog/majesty">The Unparalleled Majesty of "The Lord of the Rings"</a></li></ul><h2>Reasons I like Tolkien</h2><ul><li>You can spend years studying the legendarium and still not understand its depths</li><li>It can be enjoyed by children and adults alike</li><li>Disney <i>didn't ruin it</i> (okay, but Amazon might have)</li><li>It created an entirely new genre of fantasy</li></ul><h2>My favorite characters (in order)</h2><ol><li>Gandalf</li><li>Bilbo</li><li>Sam</li><li>Glorfindel</li><li>Galadriel</li><li>Elrond</li><li>Thorin</li><li>Sauron</li><li>Aragorn</li></ol><p>Here's what <code>elflang</code> looks like (the perfect coding language):</p><pre><code>func main(){
     fmt.Println("Aiya, Ambar!")
 }

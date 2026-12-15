@@ -128,3 +128,58 @@ body {
   ::-webkit-scrollbar-corner {
     background: #1f1c25;
   }
+
+  /* Top bar. Same layout as the bar on the joshestus.tech homepage, in its dark colors. */
+  .topbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px 24px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #2e3038;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  .topbar a {
+    border-bottom: 2px solid transparent;
+    text-decoration: none;
+  }
+
+  .topbar-brand {
+    color: #ececf1;
+    font-weight: 700;
+  }
+
+  .topbar-brand:hover {
+    color: #ececf1;
+    border-color: transparent;
+  }
+
+  .topbar-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 20px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .topbar-links a {
+    display: inline-block;
+    padding: 6px 0;
+    color: #a3a3ad;
+    font-weight: 600;
+  }
+
+  .topbar-links a:hover {
+    color: #ececf1;
+    border-color: transparent;
+  }
+
+  .topbar-links a[aria-current="page"] {
+    color: #ececf1;
+    border-color: #7ea2ff;
+  }
