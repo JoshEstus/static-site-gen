@@ -7,7 +7,7 @@ This repo holds Josh's Boot.dev static site generator and the built course site 
 - Work on a branch named `feature/<agent>/<short-slug>`, for example `feature/claude/update-template`. Open a pull request to `main`.
 - Do not push to `main` and do not merge. Josh reviews and merges. A merge to `main` deploys `docs/` to `joshestus.tech/static-site-gen/`.
 - Keep `template.html` aligned with `joshestus-hub`:
-  - Load `https://joshestus.tech/shared.css` before `/index.css`.
+  - Load `https://joshestus.tech/shared.css` before `/index.css`, and load `https://joshestus.tech/theme.js` in `<head>`.
   - Link the favicons from `https://joshestus.tech/favicon.ico`, `https://joshestus.tech/favicon.svg` and `https://joshestus.tech/apple-touch-icon.png`.
   - Keep `<header class="topbar">`, `<main>`, and `<footer class="site-footer">` matching `joshestus-hub/site/index.html`.
   - Use full `https://joshestus.tech/...` URLs for hub links in `template.html`, because `src/gencontent.py` adds the base path (`/static-site-gen/`) to every `href="/` and `src="/`.
