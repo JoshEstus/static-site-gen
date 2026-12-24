@@ -16,6 +16,6 @@ python3 src/checklinks.py
 
 ## Shared styles and navigation
 
-- `template.html` loads `https://joshestus.tech/shared.css` and `https://joshestus.tech/favicon.*` from `joshestus-hub` so the forest colors, layout width, top bar, footer and favicons stay in sync across `joshestus.tech`.
+- `template.html` loads `https://joshestus.tech/shared.css`, `https://joshestus.tech/theme.js` and `https://joshestus.tech/favicon.*` from `joshestus-hub` so the forest colors, light/dark toggle, layout width, top bar, footer and favicons stay in sync across `joshestus.tech`.
 - `static/index.css` holds only the styles specific to this course site (typography, code blocks, blockquotes, images and scrollbars).
 - See [AGENTS.md](AGENTS.md) for contributor rules.

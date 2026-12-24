@@ -12,13 +12,21 @@
 }
 
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme="light"]) {
     --code-bg: #1f2e24;
     --code-text: #e9c46a;
     --quote-bg: #17231b;
     --quote-text: #c9d3c4;
     --shadow: rgba(0, 0, 0, 0.6);
   }
+}
+
+:root[data-theme="dark"] {
+  --code-bg: #1f2e24;
+  --code-text: #e9c46a;
+  --quote-bg: #17231b;
+  --quote-text: #c9d3c4;
+  --shadow: rgba(0, 0, 0, 0.6);
 }
 
 body {
@@ -46,14 +54,23 @@ article h1:first-child {
 }
 
 @media (prefers-color-scheme: dark) {
-  h1,
-  h2,
-  h3,
-  h4,
-  h5,
-  h6 {
+  :root:not([data-theme="light"]) h1,
+  :root:not([data-theme="light"]) h2,
+  :root:not([data-theme="light"]) h3,
+  :root:not([data-theme="light"]) h4,
+  :root:not([data-theme="light"]) h5,
+  :root:not([data-theme="light"]) h6 {
     text-shadow: 2px 2px 4px #000;
   }
+}
+
+:root[data-theme="dark"] h1,
+:root[data-theme="dark"] h2,
+:root[data-theme="dark"] h3,
+:root[data-theme="dark"] h4,
+:root[data-theme="dark"] h5,
+:root[data-theme="dark"] h6 {
+  text-shadow: 2px 2px 4px #000;
 }
 
 h1 {
