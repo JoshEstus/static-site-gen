@@ -66,6 +66,10 @@ class TestHTMLNode(unittest.TestCase):
         node = LeafNode(None, "Hello, world!")
         self.assertEqual(node.to_html(), "Hello, world!")
 
+    def test_leaf_to_html_void_img(self):
+        node = LeafNode("img", "", {"src": "/images/a.webp", "alt": "A"})
+        self.assertEqual(node.to_html(), '<img src="/images/a.webp" alt="A">')
+
     def test_to_html_with_children(self):
         child_node = LeafNode("span", "child")
         parent_node = ParentNode("div", [child_node])

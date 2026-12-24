@@ -27,6 +27,24 @@ class HTMLNode():
     def __repr__(self):
         return f"HTMLNode({self.tag}, {self.value}, children: {self.children}, {self.props})"
 
+VOID_TAGS = {
+    "area",
+    "base",
+    "br",
+    "col",
+    "embed",
+    "hr",
+    "img",
+    "input",
+    "link",
+    "meta",
+    "param",
+    "source",
+    "track",
+    "wbr",
+}
+
+
 class LeafNode(HTMLNode):
 
     def __init__(self, tag, value, props=None):
@@ -37,6 +55,8 @@ class LeafNode(HTMLNode):
             raise ValueError("leaf node must have value")
         if self.tag is None:
             return self.value
+        if self.tag in VOID_TAGS:
+            return f"<{self.tag}{self.props_to_html()}>"
         return f"<{self.tag}{self.props_to_html()}>{self.value}</{self.tag}>"
 
     def __repr__(self):

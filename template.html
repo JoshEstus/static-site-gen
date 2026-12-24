@@ -1,13 +1,15 @@
 <!doctype html>
-<html>
+<html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{{ Title }}</title>
+    <title>{{ Title }} | Josh Estus</title>
+    <meta name="description" content="{{ Description }}" />
+    <link href="https://joshestus.tech/shared.css" rel="stylesheet" />
     <link href="/index.css" rel="stylesheet" />
-    <link rel="icon" href="/favicon.ico" sizes="32x32" />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="icon" href="https://joshestus.tech/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="https://joshestus.tech/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="https://joshestus.tech/apple-touch-icon.png" />
   </head>
 
   <body>
@@ -15,19 +17,25 @@
       Top bar. It matches the bar on the joshestus.tech homepage (repo
       joshestus-hub). The links use full addresses because the build adds the
       base path to every link that starts with "/". Projects is marked as the
-      current page, because this site is one of the projects.
+      current page on normal pages and omitted on 404.html.
     -->
     <header class="topbar">
       <a class="topbar-brand" href="https://joshestus.tech/">joshestus.tech</a>
       <nav aria-label="Main">
         <ul class="topbar-links">
           <li><a href="https://joshestus.tech/">Home</a></li>
-          <li><a href="https://joshestus.tech/#projects" aria-current="page">Projects</a></li>
+          <li><a href="https://joshestus.tech/#projects"{{ ProjectsCurrent }}>Projects</a></li>
           <li><a href="https://joshestus.tech/about/">About</a></li>
         </ul>
       </nav>
     </header>
 
-    <article>{{ Content }}</article>
+    <main>
+      <article>{{ Content }}</article>
+    </main>
+
+    <footer class="site-footer">
+      <p><a href="https://joshestus.tech/">joshestus.tech</a></p>
+    </footer>
   </body>
 </html>
