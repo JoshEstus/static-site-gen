@@ -1,13 +1,15 @@
 <!doctype html>
-<html>
+<html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Page not found</title>
+    <title>Page not found | Josh Estus</title>
+    <meta name="description" content="This page does not exist on this site." />
+    <link href="https://joshestus.tech/shared.css" rel="stylesheet" />
     <link href="/static-site-gen/index.css" rel="stylesheet" />
-    <link rel="icon" href="/static-site-gen/favicon.ico" sizes="32x32" />
-    <link rel="icon" href="/static-site-gen/favicon.svg" type="image/svg+xml" />
-    <link rel="apple-touch-icon" href="/static-site-gen/apple-touch-icon.png" />
+    <link rel="icon" href="https://joshestus.tech/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="https://joshestus.tech/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="https://joshestus.tech/apple-touch-icon.png" />
   </head>
 
   <body>
@@ -15,19 +17,25 @@
       Top bar. It matches the bar on the joshestus.tech homepage (repo
       joshestus-hub). The links use full addresses because the build adds the
       base path to every link that starts with "/". Projects is marked as the
-      current page, because this site is one of the projects.
+      current page on normal pages and omitted on 404.html.
     -->
     <header class="topbar">
       <a class="topbar-brand" href="https://joshestus.tech/">joshestus.tech</a>
       <nav aria-label="Main">
         <ul class="topbar-links">
           <li><a href="https://joshestus.tech/">Home</a></li>
-          <li><a href="https://joshestus.tech/#projects" aria-current="page">Projects</a></li>
+          <li><a href="https://joshestus.tech/#projects">Projects</a></li>
           <li><a href="https://joshestus.tech/about/">About</a></li>
         </ul>
       </nav>
     </header>
 
-    <article><div><h1>Page not found</h1><p>This page does not exist on this site.</p><p><a href="/static-site-gen/">Go to the course site home</a> or <a href="https://joshestus.tech/">go to joshestus.tech</a>.</p></div></article>
+    <main>
+      <article><div><h1>Page not found</h1><p>This page does not exist on this site.</p><p><a href="/static-site-gen/">Go to the course site home</a> or <a href="https://joshestus.tech/">go to joshestus.tech</a>.</p></div></article>
+    </main>
+
+    <footer class="site-footer">
+      <p><a href="https://joshestus.tech/">joshestus.tech</a></p>
+    </footer>
   </body>
 </html>
